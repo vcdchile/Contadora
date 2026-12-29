@@ -16,19 +16,19 @@ interface DeliveryApp {
 const DELIVERY_APPS: DeliveryApp[] = [
   {
     name: 'PedidosYa',
-    logoSrc: '/assets/delivery/pedidosya.svg',
+    logoSrc: './assets/delivery/pedidosya.svg',
     maxHeightClass: 'max-h-[26px]',
     accentColor: '#fa0050',
   },
   {
     name: 'Uber Eats',
-    logoSrc: '/assets/delivery/ubereats.svg',
+    logoSrc: './assets/delivery/ubereats.svg',
     maxHeightClass: 'max-h-[21px]',
     accentColor: '#06c167',
   },
   {
     name: 'Rappi',
-    logoSrc: '/assets/delivery/rappi.svg',
+    logoSrc: './assets/delivery/rappi.svg',
     maxHeightClass: 'max-h-[30px]',
     accentColor: '#ff441f',
   },

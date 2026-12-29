@@ -3,7 +3,7 @@ export const BRAND = {
   fullName: 'MJ · Tu Contadora Online',
   owner: 'María José Álvarez',
   credentials: 'Contadora Auditora y Licenciada en Contabilidad y Tributación',
-  logoSrc: '/assets/aistudio/IMG-20261228-WA0041_0988e294.jpg',
+  logoSrc: './assets/aistudio/IMG-20261228-WA0041_0988e294.jpg',
   whatsappNumber: '56944532999',
   whatsappDisplay: '+56 9 4453 2999',
 } as const;
