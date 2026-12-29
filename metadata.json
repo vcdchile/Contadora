@@ -1,0 +1,6 @@
+{
+  "name": "MJ · Tu Contadora Online",
+  "description": "Sitio web profesional de María José Álvarez, Contadora Auditora en Chile. Asesoría contable, tributaria y laboral 100% online con índices financieros actualizados de Chile y contacto directo por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
